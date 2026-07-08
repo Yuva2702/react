@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors | VitalCare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .doctor-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-4px);
+            transition: 0.3s ease;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">VitalCare</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="department.html">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="doctors.html">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section py-5">
+        <div class="container py-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                    <span class="badge bg-light text-primary mb-3">Trusted Care • Expert Team</span>
+                    <h1 class="display-5 fw-bold">Meet Our Specialist Doctors</h1>
+                    <p class="lead">Our experienced physicians and specialists are committed to delivering compassionate, modern healthcare for every patient.</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="appointment.html" class="btn btn-light text-primary fw-semibold">Book Appointment</a>
+                        <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card shadow border-0">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Why Choose VitalCare?</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li>✓ 24/7 Emergency Services</li>
+                                <li>✓ Skilled Specialist Doctors</li>
+                                <li>✓ Advanced Diagnostics</li>
+                                <li>✓ Friendly Patient Care</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <section class="container mb-5">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Our Expert Doctors</h2>
+                <p class="text-muted">Browse our skilled team of doctors across major medical specialties.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card doctor-card h-100 border-0 shadow-sm">
+                        <img src="images/i6.jpg" class="card-img-top" alt="Doctor Priya Sharma">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Available</span>
+                            <h5 class="card-title">Dr. Priya Sharma</h5>
+                            <p class="text-muted mb-2">Cardiology</p>
+                            <p class="small mb-2"><strong>Qualification:</strong> MBBS, MD (Cardiology)</p>
+                            <p class="small mb-2"><strong>Experience:</strong> 12 Years</p>
+                            <p class="small mb-2"><strong>Fee:</strong> ₹600</p>
+                            <p class="small">Specialist in heart care, preventive treatment, and advanced cardiac support.</p>
+                            <a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card doctor-card h-100 border-0 shadow-sm">
+                        <img src="images/i5.jpg" class="card-img-top" alt="Doctor Rahul Kumar">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Available</span>
+                            <h5 class="card-title">Dr. Rahul Kumar</h5>
+                            <p class="text-muted mb-2">Orthopedics</p>
+                            <p class="small mb-2"><strong>Qualification:</strong> MBBS, MS</p>
+                            <p class="small mb-2"><strong>Experience:</strong> 10 Years</p>
+                            <p class="small mb-2"><strong>Fee:</strong> ₹500</p>
+                            <p class="small">Expert in bone care, joint treatment, fractures, and sports injury recovery.</p>
+                            <a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card doctor-card h-100 border-0 shadow-sm">
+                        <img src="images/i7.jpg" class="card-img-top" alt="Doctor Anitha Devi">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Available</span>
+                            <h5 class="card-title">Dr. Anitha Devi</h5>
+                            <p class="text-muted mb-2">Pediatrics</p>
+                            <p class="small mb-2"><strong>Qualification:</strong> MBBS, MD</p>
+                            <p class="small mb-2"><strong>Experience:</strong> 11 Years</p>
+                            <p class="small mb-2"><strong>Fee:</strong> ₹450</p>
+                            <p class="small">Caring for infants, children, and adolescents with holistic pediatric treatment.</p>
+                            <a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card doctor-card h-100 border-0 shadow-sm">
+                        <img src="images/i9.jpg" class="card-img-top" alt="Doctor Karthik">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">Limited</span>
+                            <h5 class="card-title">Dr. Karthik</h5>
+                            <p class="text-muted mb-2">Neurology</p>
+                            <p class="small mb-2"><strong>Qualification:</strong> MBBS, DM</p>
+                            <p class="small mb-2"><strong>Experience:</strong> 9 Years</p>
+                            <p class="small mb-2"><strong>Fee:</strong> ₹700</p>
+                            <p class="small">Focused on brain, spinal cord, and nervous system disorders with expert care.</p>
+                            <a href="appointment.html" class="btn btn-outline-primary btn-sm">Check Availability</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card doctor-card h-100 border-0 shadow-sm">
+                        <img src="images/i8.jpg" class="card-img-top" alt="Doctor Meena">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Available</span>
+                            <h5 class="card-title">Dr. Meena</h5>
+                            <p class="text-muted mb-2">Dermatology</p>
+                            <p class="small mb-2"><strong>Qualification:</strong> MBBS, MD</p>
+                            <p class="small mb-2"><strong>Experience:</strong> 8 Years</p>
+                            <p class="small mb-2"><strong>Fee:</strong> ₹500</p>
+                            <p class="small">Specialist in skin, hair, and nail disorders using modern dermatology treatment.</p>
+                            <a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card doctor-card h-100 border-0 shadow-sm">
+                        <img src="images/i6.jpg" class="card-img-top" alt="Doctor Kavitha">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Available</span>
+                            <h5 class="card-title">Dr. Kavitha</h5>
+                            <p class="text-muted mb-2">Gynecology</p>
+                            <p class="small mb-2"><strong>Qualification:</strong> MBBS, MS (OBG)</p>
+                            <p class="small mb-2"><strong>Experience:</strong> 13 Years</p>
+                            <p class="small mb-2"><strong>Fee:</strong> ₹650</p>
+                            <p class="small">Providing expert care for women’s health, pregnancy, and maternity services.</p>
+                            <a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <div class="bg-light rounded-4 p-4 shadow-sm">
+                        <h3 class="fw-bold mb-3">Need urgent help?</h3>
+                        <p class="text-muted">Our emergency team is available 24/7 for immediate medical support and quick response.</p>
+                        <ul class="list-unstyled mb-0">
+                            <li><strong>Emergency:</strong> +91 98765 43210</li>
+                            <li><strong>Email:</strong> vitalcare@gmail.com</li>
+                            <li><strong>Hours:</strong> Monday - Saturday, 8:00 AM - 8:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h4 class="fw-bold mb-3">Schedule a consultation</h4>
+                            <p class="text-muted">Book your visit with our specialists and receive a prompt response from our care team.</p>
+                            <a href="appointment.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <div>
+                <h5 class="mb-1">VitalCare</h5>
+                <p class="mb-0 small text-white-50">© 2026 VitalCare. All Rights Reserved.</p>
+            </div>
+            <div class="d-flex gap-3 mt-3 mt-md-0">
+                <a href="privacy.html" class="text-white-50 text-decoration-none">Privacy</a>
+                <a href="terms.html" class="text-white-50 text-decoration-none">Terms</a>
+                <a href="faq.html" class="text-white-50 text-decoration-none">FAQ</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

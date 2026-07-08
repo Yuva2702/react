@@ -1,0 +1,68 @@
+:root {
+    --brand-primary: #7f9a8e;
+    --brand-dark: #4f5f58;
+    --brand-accent: #c8bba6;
+    --brand-light: #f7f3eb;
+    --surface: #f5efe7;
+    --surface-2: #f8f4ee;
+}
+
+body {
+    background: linear-gradient(180deg, var(--surface) 0%, var(--surface-2) 100%);
+    color: var(--brand-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-white-50 {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.navbar-dark.bg-primary,
+.bg-primary {
+    background-color: var(--brand-primary) !important;
+}
+
+.bg-dark {
+    background-color: #6c7c73 !important;
+}
+
+.navbar-dark .navbar-nav .nav-link,
+.navbar-brand {
+    color: var(--brand-light) !important;
+}
+
+.hero,
+.hero-section {
+    background: linear-gradient(135deg, var(--brand-primary), var(--brand-accent)) !important;
+    color: #fdfaf5;
+}
+
+.btn-primary {
+    background-color: var(--brand-primary) !important;
+    border-color: var(--brand-primary) !important;
+}
+
+.btn-outline-light,
+.btn-outline-primary {
+    color: var(--brand-primary) !important;
+    border-color: var(--brand-primary) !important;
+}
+
+.btn-outline-light:hover,
+.btn-outline-primary:hover {
+    background-color: var(--brand-primary) !important;
+    color: #fdfaf5 !important;
+}
+
+.badge.bg-light.text-primary {
+    color: var(--brand-primary) !important;
+}
+
+.card {
+    background-color: var(--surface-2) !important;
+    border-color: #e8e2d8 !important;
+}
+
+.text-primary {
+    color: var(--brand-primary) !important;
+}

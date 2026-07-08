@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - VitalCare</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>VitalCare</h1>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="services.html">Services</a> |
+            <a href="doctors.html">Doctors</a> |
+            <a href="appointment.html">Appointment</a> |
+            <a href="contact.html">Contact</a> |
+            <a href="login.html">Login</a> |
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <h2 align="center">Patient Registration</h2>
+
+    <form>
+
+        <table align="center" cellpadding="8">
+
+            <tr>
+                <td>Full Name</td>
+                <td><input type="text" placeholder="Enter your name" required></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <input type="radio" name="gender"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td>Date of Birth</td>
+                <td><input type="date" required></td>
+            </tr>
+
+            <tr>
+                <td>Phone Number</td>
+                <td><input type="tel" placeholder="Enter phone number" required></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email" placeholder="Enter email" required></td>
+            </tr>
+
+            <tr>
+                <td>Address</td>
+                <td><textarea rows="4" cols="25" placeholder="Enter address"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Create Password</td>
+                <td><input type="password" placeholder="Create password" required></td>
+            </tr>
+
+            <tr>
+                <td>Confirm Password</td>
+                <td><input type="password" placeholder="Confirm password" required></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    Already have an account?
+                    <a href="login.html">Login Here</a>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <hr>
+
+    
+</body>
+</html>
